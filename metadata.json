@@ -1,0 +1,5 @@
+{
+  "name": "FitNova",
+  "description": "Premium Fitness application with AI coaching, community feed, and gym mapping.",
+  "requestFramePermissions": ["geolocation"]
+}
